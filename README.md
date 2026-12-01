@@ -20,7 +20,7 @@ Pirituba tem 179.724 moradores em 13,6 km² (Censo 2022).
 - **Proposta.** Uma linha de micro-ônibus por estação (Piqueri, Pirituba e Vila Clarice) ligando os 40 setores prioritários ao trem, mais reforço dos ônibus atuais. Meta: +636 saídas por dia a 500 m de casa. Detalhes na seção 10 do notebook e na documentação.
 - **Trem e metrô.** A ferrovia Santos–Jundiaí foi construída entre 1862 e 1867; a estação Pirituba abriu em 1885, Vila Clarice em 1955 e Piqueri em 1960 (fonte: Estações Ferroviárias do Estado de São Paulo). Não há metrô no distrito.
 
-A tabela com os 10 setores mais críticos está em [`saida/top10_setores_carga.csv`](saida/top10_setores_carga.csv). O mapa interativo está em [`saida/mapa_pirituba.html`](saida/mapa_pirituba.html): abra no navegador e passe o mouse sobre um setor.
+A tabela com os 10 setores mais críticos está em [`saida/top10_setores_carga.csv`](saida/top10_setores_carga.csv). O mapa interativo está em [`saida/mapa_pirituba.html`](saida/mapa_pirituba.html): abra no navegador, pinte os setores por distância, quantidade de ônibus e trens ou índice de acesso, aplique filtros (por exemplo, só os setores com parada a mais de 200 m) e veja o resumo de moradores se atualizar. Também dá para ver Pirituba junto com a cidade toda, com os outros 95 distritos coloridos pelo índice de acesso. Para refazê-lo sem rodar o notebook inteiro: `python notebooks/gerar_mapa_interativo.py`.
 
 ## Conteúdo do repositório
 
