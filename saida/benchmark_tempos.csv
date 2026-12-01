@@ -1,0 +1,4 @@
+﻿destino,percurso,total_min,a_pe_min,alternativa_google,trem_metro_min,pct_a_pe
+Estação Palmeiras-Barra Funda,"Linha 7-Rubi, direto",33,24,igual ao trajeto acima,9,73.0
+Estação Sé,Linha 7-Rubi até a Luz + Linha 1-Azul,72,24,Linha 7 + Linha 3-Vermelha: 51 min,48,33.0
+Estação Pinheiros,Linha 7-Rubi até a Luz + Linha 4-Amarela,80,24,ônibus e trem: 1 h 16,56,30.0

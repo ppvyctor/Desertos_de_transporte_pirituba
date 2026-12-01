@@ -1,0 +1,16 @@
+# Dados brutos: grandes demais para o GitHub (veja o README)
+dados/
+*.zip
+SP_setores_CD2022.gpkg
+geoportal_*.gpkg
+
+# Material de trabalho que não faz parte da entrega
+Projeto_Desertos_Transporte_resumo_v2.pptx
+Desertos_Transporte.ipynb
+mapa_indice.html
+
+# Python e Jupyter
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+src/proto.py

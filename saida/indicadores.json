@@ -1,0 +1,230 @@
+{
+ "populacao": 179724,
+ "setores": 478,
+ "area_km2": 13.6,
+ "densidade_hab_km2": 13229,
+ "deserto_absoluto_setores": 0,
+ "cidade_pct_deserto_absoluto": 0.49,
+ "dist_mediana_m": 116,
+ "dist_media_m": 132,
+ "dist_dp_m": 76,
+ "setor_pop_media": 376,
+ "distritos_melhores": [
+  "República",
+  "Sé",
+  "Artur Alvim"
+ ],
+ "distritos_piores": [
+  "Anhanguera",
+  "Parelheiros",
+  "Marsilac"
+ ],
+ "pct_acima_300m": 4.6,
+ "pct_acima_500m": 0.0,
+ "pct_ate_200m": 84.1,
+ "freq_mediana": 5423,
+ "freq_mediana_cidade": 5617,
+ "freq_p10": 1299,
+ "freq_p10_cidade": 1935,
+ "freq_p25": 2295,
+ "freq_p25_cidade": 3450,
+ "pct_freq_menos_1000": 4.8,
+ "pct_freq_menos_2000": 23.7,
+ "pct_classe_dist": {
+  "Bem atendido": 50.9,
+  "Atendimento regular": 32.2,
+  "Atenção": 9.4,
+  "Deserto relativo": 7.5
+ },
+ "pct_classe_freq": {
+  "Bem atendido": 48.0,
+  "Atendimento regular": 21.8,
+  "Atenção": 6.7,
+  "Deserto relativo": 23.6
+ },
+ "pop_classe_dist": {
+  "Bem atendido": 91470,
+  "Atendimento regular": 57909,
+  "Atenção": 16877,
+  "Deserto relativo": 13468
+ },
+ "pop_classe_freq": {
+  "Bem atendido": 86309,
+  "Atendimento regular": 39091,
+  "Atenção": 11971,
+  "Deserto relativo": 42353
+ },
+ "setores_classe_dist": {
+  "Bem atendido": 242,
+  "Atendimento regular": 149,
+  "Atenção": 44,
+  "Deserto relativo": 43
+ },
+ "setores_classe_freq": {
+  "Bem atendido": 216,
+  "Atendimento regular": 99,
+  "Atenção": 31,
+  "Deserto relativo": 132
+ },
+ "trilho_ate_500": 11.3,
+ "trilho_ate_1000": 43.0,
+ "trilho_acima_2000": 21.6,
+ "trilho_freq_faixa": {
+  "Até 500 m": 3356,
+  "500 m a 1 km": 4296,
+  "1 a 2 km": 6632,
+  "Mais de 2 km": 7781
+ },
+ "trilho_pop_faixa": {
+  "Até 500 m": 11.3,
+  "500 m a 1 km": 31.7,
+  "1 a 2 km": 35.3,
+  "Mais de 2 km": 21.6
+ },
+ "spearman_trilho_freq": 0.53,
+ "prioridade_setores": 40,
+ "prioridade_pop": 20734,
+ "prioridade_pct": 11.5,
+ "posicao_distrito": 68,
+ "n_distritos": 96,
+ "cortes_dist_m": [
+  117,
+  187,
+  239
+ ],
+ "cortes_freq_dia": [
+  5617,
+  3003,
+  1935
+ ],
+ "top10_pop": 6673,
+ "robustez_spearman_min": 0.89,
+ "robustez_overlap_min": 0.51,
+ "robustez_overlap_media": 0.68,
+ "validacao_gtfs": {
+  "metro": 100.0,
+  "trem": 94.9,
+  "onibus": 99.5
+ },
+ "paradas_gtfs": 34899,
+ "partidas_gtfs": 8571437,
+ "pico_pct_dia": 37.4,
+ "horas_func": 18,
+ "pct_func_5_23": 92.4,
+ "onibus_dia_mediana": 5423,
+ "onibus_dia_mediana_cidade": 5581,
+ "onibus_faixas": {
+  "Até 1.000 por dia (até 56 por hora)": 6.1,
+  "1.000 a 2.500 por dia (56 a 139 por hora)": 20.7,
+  "2.500 a 5.000 por dia (139 a 278 por hora)": 19.2,
+  "5.000 a 10.000 por dia (278 a 556 por hora)": 40.2,
+  "Mais de 10.000 por dia (mais de 556 por hora)": 13.8
+ },
+ "onibus_pct_menos_1000": 6.1,
+ "onibus_pct_menos_2500": 26.9,
+ "trem_estacoes": {
+  "Piqueri": 322,
+  "Pirituba": 322,
+  "Vila Clarice": 322
+ },
+ "onibus_parada_faixas": {
+  "Até 5 por hora (até 90 por dia)": 49.6,
+  "5 a 10 por hora (90 a 180 por dia)": 18.1,
+  "10 a 20 por hora (180 a 360 por dia)": 18.1,
+  "20 a 40 por hora (360 a 720 por dia)": 12.9,
+  "Mais de 40 por hora (mais de 720 por dia)": 1.3
+ },
+ "onibus_parada_pct_ate10h": 67.7,
+ "onibus_parada_pct_ate20h": 85.8,
+ "onibus_parada_med_hora": 5,
+ "onibus_parada_med_hora_cidade": 10,
+ "trem_estacao_prox": {
+  "Pirituba": {
+   "pct": 47.4,
+   "por_hora": 18,
+   "trens_dia": 322
+  },
+  "Piqueri": {
+   "pct": 24.4,
+   "por_hora": 18,
+   "trens_dia": 322
+  },
+  "Vila Clarice": {
+   "pct": 16.9,
+   "por_hora": 18,
+   "trens_dia": 322
+  },
+  "Jaraguá": {
+   "pct": 11.3,
+   "por_hora": 18,
+   "trens_dia": 322
+  }
+ },
+ "trem_dist_faixas": {
+  "Até 500 m": 11.3,
+  "500 m a 1 km": 31.7,
+  "1 a 2 km": 35.3,
+  "Mais de 2 km": 21.6
+ },
+ "trem_estacao_pct": {
+  "Pirituba": 47.4,
+  "Piqueri": 24.4,
+  "Vila Clarice": 16.9,
+  "Jaraguá": 11.3
+ },
+ "trem_media_estacao": 322,
+ "metro_dist_min_km": 1.4,
+ "metro_mais_proximo": "Freguesia do Ó",
+ "metro_setores_500m": 0,
+ "origem": {
+  "setor": "355030863000282",
+  "dist_parada_m": 442,
+  "pop": 410,
+  "dist_estacao_m": 1249,
+  "estacao": "Pirituba",
+  "lat": -23.48265,
+  "lon": -46.73654
+ },
+ "benchmark": {
+  "Estação Palmeiras-Barra Funda": {
+   "total_min": 33,
+   "a_pe_min": 24,
+   "percurso": "Linha 7-Rubi, direto"
+  },
+  "Estação Sé": {
+   "total_min": 72,
+   "a_pe_min": 24,
+   "percurso": "Linha 7-Rubi até a Luz + Linha 1-Azul"
+  },
+  "Estação Pinheiros": {
+   "total_min": 80,
+   "a_pe_min": 24,
+   "percurso": "Linha 7-Rubi até a Luz + Linha 4-Amarela"
+  }
+ },
+ "prop_estacoes": {
+  "Piqueri": {
+   "setores": 14,
+   "moradores": 7634,
+   "dist_estacao_m": 825,
+   "saidas_dia": 1323,
+   "rua_referencia": "Av. Paula Ferreira"
+  },
+  "Pirituba": {
+   "setores": 15,
+   "moradores": 7443,
+   "dist_estacao_m": 1026,
+   "saidas_dia": 1183,
+   "rua_referencia": "R. Benedito Pereira"
+  },
+  "Vila Clarice": {
+   "setores": 11,
+   "moradores": 5657,
+   "dist_estacao_m": 686,
+   "saidas_dia": 1543,
+   "rua_referencia": "Av. Agenor Couto De Magalhães"
+  }
+ },
+ "meta_saidas_dia": 636,
+ "saidas_linha_10min": 216
+}
